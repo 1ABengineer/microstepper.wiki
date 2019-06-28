@@ -1,5 +1,7 @@
 ![front side](https://github.com/1ABengineer/microstepper/blob/master/images/microstepperfront.png)Welcome to the microstepper wiki!
  micro stepper Is a small Board 19 by 33 millimetres with Which you can Drive small stepper motor thru a rs485 serial communication!
-the hard of this circuit is the microchip 12F1840 microprocessor ![](https://github.com/1ABengineer/microstepper/blob/master/images/processor.png)
-the motor driver is an l293dd![](https://github.com/1ABengineer/microstepper/blob/master/images/motordriver.png)
+the hard of this circuit is the microchip 12F1840 microprocessor ![](https://github.com/1ABengineer/microstepper/blob/master/images/processor.png).
+
+the motor driver is an l293dd whit some 74ls logic ![](https://github.com/1ABengineer/microstepper/blob/master/images/motordriver.png).
+
 
