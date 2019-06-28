@@ -6,4 +6,8 @@ the motor driver is an l293dd whit some 74ls logic. ![](https://github.com/1ABen
 
 serial comunication is done with a max485.![](https://github.com/1ABengineer/microstepper/blob/master/images/rs485%20comunication.png)
 
+and the power suply is based on a 78m05.![](https://github.com/1ABengineer/microstepper/blob/master/images/power%20suply.png)
+
+the board has one button , when pusht on startup the microcontroler aspects a addres
+
 
