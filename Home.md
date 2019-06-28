@@ -10,4 +10,6 @@ and the power suply is based on a 78m05.![](https://github.com/1ABengineer/micro
 
 the board has one button , when pusht on startup the microcontroler aspects a addres.![](https://github.com/1ABengineer/microstepper/blob/master/images/button%20input.png)
 
+all connectors are off the jst-sh type
+
 
